@@ -1,7 +1,3 @@
-# NotoQin
-古琴字體，可用於 Musescore4。[安裝教學](http://example.net/)<br>
-Font for Guqin Score to be used in Musescore4. Installation guide can be found [here].
-
 ## 左手 Left Hand
 ### 手指 Fingers
 |字母／符號 Symbol | 指法 Fingering |
